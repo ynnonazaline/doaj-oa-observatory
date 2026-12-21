@@ -1,8 +1,8 @@
 {
-"generated_at": "2026-12-14",
+"generated_at": "2026-12-21",
 "source": "github.com/wosaide/wosaide-journal-lists (SCOPUS/ext_list_Jul_2026.csv)",
 "scopus_total": 74473,
-"corpus_total": 962,
+"corpus_total": 967,
 "matched": 200,
 "issns": {
 "0006-8241": "Active",
